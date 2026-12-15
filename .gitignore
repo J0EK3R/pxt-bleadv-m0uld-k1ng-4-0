@@ -10,3 +10,6 @@ _site
 *.tgz
 .header.json
 .simstate.json
+# npm lockfile: only pins the local MakeCode build tools (pxt-microbit),
+# it is not part of the published extension
+package-lock.json
